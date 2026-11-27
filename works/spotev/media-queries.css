@@ -1,0 +1,16 @@
+@media screen and (max-width: 768px) {
+    .container{
+        display: flex;
+        flex-direction: column-reverse;
+    }
+
+    .column1{
+        /*background-color: blueviolet;*/
+        height: 60vh;
+    }
+
+    .column2{
+        height: 40vh;
+        width: 100%;
+    }
+}

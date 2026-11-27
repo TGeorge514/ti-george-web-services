@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Prestigius cars in Montreal</title>
+    
+    <!-- Bootstrap v.5.3.8 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    
+    <link rel="stylesheet" href="./css/categories.css">
+    <link rel="stylesheet" href="./css/indexFLEX.css">
+    
+    <!--<link rel="stylesheet" href="css/bootstrap/bootstrap.css">
+    <link rel="stylesheet" href="css/bootstrap/bootstrap.min.css">-->
+    
+    <script>
+        function findDealer(car){
+            switch(car){
+                case 1: document.getElementById("car-dealer").innerHTML = "BMW West-Island<br>2000 Transcanadienne Sud, Dorval, QC H9P 2N4<br>(514) 683-2000";
+                break;
+                case 2: document.getElementById("car-dealer").innerHTML = "Mercedez-Benz West-Island<br>4525 Boul Saint-Jean, Dollard-des-Ormeaux, QC H9H 2A7<br>(514) 620-5900";
+                break;
+                case 3: document.getElementById("car-dealer").innerHTML = "Porsche Prestige<br>3535 Chemin de la Côte-de-Liesse, Saint-Laurent, QC H4N 2N5<br>(514) 356-7777";
+                break;
+                case 4: document.getElementById("car-dealer").innerHTML = "Decarie Motors Jaguar Land Rover<br>8255 Rue Bougainville, Montréal, QC H4P 2T3<br>(514) 334-9910";
+                break;
+            }
+        }    
+    </script>
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg bg-body-tertiary" data-bs-theme="dark">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="#">Prestige Montreal</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="about.html">About</a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            Categories
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="./car.html" disabled>Car dealers</a></li>
+                            <li><a class="dropdown-item" href="./jewlery.html">Jewelery</a></li>
+                            <li><a class="dropdown-item" href="./prestige-restaurant.html">Haute cuisine</a></li>
+                            <li><a href="./clothing.html" class="dropdown-item">Clothing stores</a></li>
+                        </ul>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    
+    <h1 style="text-align: center; font-size: 2.5em;">Prestigeous Car dealers in Montreal</h1>
+    <div class="prestige">
+        <div class="prestige-section">
+            <img src="./img/cars/bmw-m6-gran-coupe-5.jpg" alt="prestigeous bmw">
+            
+            <p class="middle-text">At every touch of the accelerator pedal, the engine draws fresh air in through the large inlets in the aerodynamic front fascia </p>
+            <a href="#car-dealer"><button class="find-btn btn btn-primary" onclick="findDealer(1)">Find Dealer</button></a>
+            <p class="rest-name">BMW</p>
+        </div>
+        <hr>
+        <div class="prestige-section">
+            <img src="./img/cars/Mercedes-Benz-S63_AMG-2018.jpg" alt="prestigeous mercedes benz">
+            
+            <p class="middle-text">It sets the tone for others to follow, and the Mercedes-AMG S 63 4Matic+ is the best one you can buy. </p>
+            <a href="#car-dealer"><button class="find-btn btn btn-primary" onclick="findDealer(2)">Find Dealer</button></a>
+            <p class="rest-name">MERCEDES-BENZ</p>
+        </div>
+        <hr>
+        <div class="prestige-section">
+            <img src="./img/cars/cayenne.jpg" alt="prestigeous porsche">
+            
+            <p class="middle-text">Best-selling Porsche ever - enjoy the authentic Porsche's DNA without worrying about the potholes. </p>
+            <a href="#car-dealer"><button class="find-btn btn btn-primary" onclick="findDealer(3)">Find Dealer</button></a>
+            <p class="rest-name">PORSCHE</p>
+        </div>
+        <hr>
+        <div class="prestige-section">
+            <img src="./img/cars/2018-range-rover-sport.jpg" alt="prestigeous range">
+            
+            <p class="middle-text">Combining Both Efficiency & Performance To The Most Dynamic SUV. Class Leading Performance</p>
+            <a href="#car-dealer"><button class="find-btn btn btn-primary" onclick="findDealer(4)">Find Dealer</button></a>
+            <P class="rest-name">RANGE ROVER</P>
+        </div>
+        <hr>
+    </div>
+    <div id="car-dealer" class="the-dealer"></div>
+    
+    <footer>
+        <p>
+            All rights reserved. ti-george web services &copy; 2025
+        </p>
+        <div>
+            <!-- Back button -->
+            <a href="index.html" class="text-primary">Back Home
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-arrow-left-circle" viewBox="0 0 16 16">
+                    <path fill-rule="evenodd" d="M1 8a7 7 0 1 0 14 0A7 7 0 0 0 1 8m15 0A8 8 0 1 1 0 8a8 8 0 0 1 16 0m-4.5-.5a.5.5 0 0 1 0 1H5.707l2.147 2.146a.5.5 0 0 1-.708.708l-3-3a.5.5 0 0 1 0-.708l3-3a.5.5 0 1 1 .708.708L5.707 7.5z"/>
+                </svg>
+            </a>
+        </div>
+    </footer>
+    
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    <!--<script src="scripts/bootstrap/bootstrap.min.js"></script>
+    <script src="scripts/bootstrap/bootstrap.bundle.min.js"></script>-->
+</body>
+</html>

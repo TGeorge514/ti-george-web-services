@@ -1,0 +1,21 @@
+/******************* General Styles ***********************/
+/*main colors*/
+:root{
+    --main-blue: #4c5fd5;
+    --main-grey: #dadbf1;
+}
+
+/*reset margins*/
+*{
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.serif-font{
+    font-family: Georgia, Times, 'Times New Roman', serif;
+}
+
+.blue-background{
+    background-color: var(--main-blue);
+}

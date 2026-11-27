@@ -1,0 +1,101 @@
+/*****************************************
+*******************index******************
+******************************************/
+h1, h2{
+    text-align: center;
+    font-size: 2.5em;
+    text-transform: capitalize;
+}
+
+h1{
+    font-weight: bold;
+}
+
+.container{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 5em;
+    margin: 2% auto;
+}
+
+.container .box:nth-child(1){
+    background: url(../img/cars/lambo.jpg);
+    background-size: cover;
+    background-size: 100% 100%;
+}
+
+.container .box:nth-child(2){
+    background: url(../img/jewlery/gucci.jpg);
+    background-size: cover;
+    background-size: 100% 100%;   
+}
+
+.container .box:nth-child(3){
+    background: url(../img/restaurant/fine-fish.jpeg);
+    background-size: cover;
+    background-size: 100% 100%;
+}
+
+.container .box:nth-child(4){
+    background: url(../img/clothing/three-stylish-street-fashion-young-black-people.jpg);
+    background-size: cover;
+    background-size: 100% 100%;
+}
+
+.box{
+    border: 2px solid;
+    width: 45%;
+    height: 300px;
+    padding: 0;
+    font-weight: bold;
+    position: relative;
+}
+
+.text-description p{
+    text-shadow: 5px 5px 5px #000;
+    text-align: center;
+}
+
+.text-description p:hover{
+    font-size: 1.35em;
+}
+
+.text-description .img-title:hover{
+    font-size: 1.9em;
+}
+
+.img-title{
+    font-weight: 900;
+    font-size: 1.75em;
+}
+
+.btn-go{
+    font-weight: 800;
+    font-size: 1.25em;
+    min-width: 23%;
+    width: auto;
+    position: absolute;
+    bottom: 0;
+    border: none;
+}
+
+.btn-go:hover{
+    cursor: pointer;
+}
+
+footer{
+    text-align: center;
+    font-style: italic; 
+    display: flex;
+    justify-content: center;
+    gap: 2em;
+}
+
+footer a{
+    text-decoration: none;
+}
+
+footer a:hover{
+    text-decoration: underline;
+    font-size: 1.25em;
+}

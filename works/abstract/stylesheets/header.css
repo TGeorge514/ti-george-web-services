@@ -1,0 +1,33 @@
+header{
+    background-color: #000;
+    color: #fff;
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: nowrap;
+    padding: 2% 0;
+}
+
+header div{
+    width: 45%;
+}
+
+/*header img{
+    background-color: #fff;
+}*/
+
+
+
+header input{
+    border-radius: 10%;
+    font-size: 1.5em;
+    padding: 2% 2%;
+    display: inline;
+    border: #fff solid 1px;
+    color: #fff;
+    margin: auto 2%;
+}
+
+header > div:nth-child(2) > input:nth-child(1){
+    background-color: transparent;
+}
+

@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Prestige Restaurent</title>
+
+    <link rel="stylesheet" href="./css/indexFLEX.css">
+    <link rel="stylesheet" href="./css/categories.css">
+
+    <!-- Bootstrap v.5.3.8 CSS -->  
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+    <!--<link rel="stylesheet" href="css/bootstrap/bootstrap.css">
+    <link rel="stylesheet" href="css/bootstrap/bootstrap.min.css">-->
+
+    <script>
+        function findDealer(car){
+            switch(car){
+                case 1: document.getElementById("car-dealer").innerHTML = "Le Club Chasse et Peche<br>423 Rue Saint-Claude, Montréal, QC H2Y 3B6<br>(514) 861-1112";
+                        break;
+                case 2: document.getElementById("car-dealer").innerHTML = "Scarlet Exclusive<br>139 Saint-Paul St W, Montreal, QC H2Y 1Z3<br>(514) 507-4558";
+                        break;
+                case 3: document.getElementById("car-dealer").innerHTML = "Ristorante Beatrice<br>1504 Sherbrooke St W, Montreal, QC H3G 1L3<br>(514) 937-6009";
+                        break;
+                case 4: document.getElementById("car-dealer").innerHTML = "Ritz Carlton<br>1228 Sherbrooke St W, Montreal, QC H3G 1H6<br>(514) 842-4212";
+                        break;
+            }
+        }    
+    </script>
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg bg-body-tertiary" data-bs-theme="dark">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="#">Prestige Montreal</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="about.html">About</a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            Categories
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="./car.html">Car dealers</a></li>
+                            <li><a class="dropdown-item" href="./jewlery.html">Jewelery</a></li>
+                            <li><a class="dropdown-item" href="./prestige-restaurant.html" disabled>Haute cuisine</a></li>
+                            <li><a href="./clothing.html" class="dropdown-item">Clothing stores</a></li>
+                        </ul>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <h1 style="text-align: center; font-size: 2.5em;">Prestigious Restaurants in Montreal</h1>
+    <div class="prestige">
+        <div class="prestige-section">
+            <img src="./img/restaurant/club-chasse-et-peche.jpg" alt="Prestigious restaurant">
+            
+            <p class="middle-text">Romantic lodge setting for Chef Claude Pelletier’s refined Québécois fish & game dishes</p>
+            <a href="#car-dealer"><button class="find-btn btn btn-primary" onclick="findDealer(1)">Get Info</button></a>
+            <p class="rest-name">LE CLUB CHASSE ET PECHE</p>
+        </div>
+        <hr>
+        <div class="prestige-section">
+            <img src="./img/restaurant/scarlet-exclusive.jpg" alt="Prestigious restaurant">
+            
+            <p class="middle-text">Posh eatery & lounge serving a seafood-heavy menu of Modern European small plates & entrees.</p>
+            <a href="#car-dealer"><button class="find-btn btn btn-primary" onclick="findDealer(2)">Get Info</button></a>
+            <p class="rest-name">SCARLET EXCLUSIVE</p>
+        </div>
+        <hr>
+        <div class="prestige-section">
+            <img src="./img/restaurant/RISTORANTE-BEATRICE.jpg" alt="Prestigious restaurant">
+            
+            <p class="middle-text">Fine Italian dining with a set-price lunch in a warmly lit space, plus a streetside terrace</p>
+            <a href="#car-dealer"><button class="find-btn btn btn-primary" onclick="findDealer(3)">Get Info</button></a>
+            <p class="rest-name">RISTORANTE BEATRICE</p>
+        </div>
+        <hr>
+        <div class="prestige-section">
+            <img src="./img/restaurant/ritzcarlton.avif" alt="Prestigious restaurant">
+
+            <p class="middle-text">Posh spot at the Ritz-Carlton with a clever, elevated French menu, weekend brunch & outdoor seating.</p>
+            <a href="#car-dealer"><button class="find-btn btn btn-primary" onclick="findDealer(4)">Get Info</button></a>
+            <P class="rest-name">RITZ CARLTON</P>
+        </div>
+        <hr>
+    </div>
+    <div id="car-dealer" class="the-dealer"></div> 
+    <footer>
+        <p>
+            All rights reserved. ti-george web services &copy; 2025
+        </p>
+    </footer>   
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+
+    <!--<script src="scripts/bootstrap/bootstrap.min.js"></script>
+    <script src="scripts/bootstrap/bootstrap.bundle.min.js"></script>-->
+</body>
+</html>

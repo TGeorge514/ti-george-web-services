@@ -1,0 +1,26 @@
+/************************
+** Main Section Top *****
+*************************/
+main{
+    color: var(--grey-dark);
+}
+
+main section:nth-child(1){
+    text-transform: uppercase;
+    color: var(--tijo-red);
+    text-align: center;
+    margin-top: 7%;
+}
+
+main section:nth-child(1) h1{
+    font-size: var(--big-title);
+    font-weight: 900;
+}
+
+/***************************
+*** Main Section Middle ***
+***************************/
+section p.text-description{
+    width: var(--width-menu);
+    margin: 0 auto;
+}

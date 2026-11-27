@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Clothing Stores in Montreal</title>
+
+    <link rel="stylesheet" href="./css/indexFLEX.css">
+    <link rel="stylesheet" href="./css/categories.css">
+
+    <link rel="stylesheet" href="css/bootstrap/bootstrap.css">
+    <link rel="stylesheet" href="css/bootstrap/bootstrap.min.css">
+    <script>
+        function findDealer(car){
+            switch(car){
+                case 1: document.getElementById("car-dealer").innerHTML = "Dolce & Gabbana<br>Holt Renfrew, 1300 Sherbrooke St W, Montreal, Quebec H3G 1H9<br>44 (151) 9470875";
+                        break;
+                case 2: document.getElementById("car-dealer").innerHTML = "Prada<br>139 Saint-Paul St W, Montreal, QC H2Y 1Z3<br>(514) 507-4558";
+                        break;
+                case 3: document.getElementById("car-dealer").innerHTML = "Jordan<br>705 Saint-Catherine St W, Montreal, Quebec, H4B 4G5<br>(514) 400-1065";
+                        break;
+                case 4: document.getElementById("car-dealer").innerHTML = "Tom Form<br>1429 Crescent St, Montreal, Quebec H3G 2B2<br>(514) 842-4212";
+                        break;
+            }
+        }    
+    </script>
+</head>
+<body>
+    <h1 style="text-align: center; font-size: 2.5em;">Prestigious Fashion in Montreal</h1>
+    <div class="prestige">
+        <div class="prestige-section">
+            <img src="./img/clothing/handbag.jpg" alt="Prestigious clothing">
+            
+            <p class="middle-text">You will find a special selection of clothing and accessories: from soft cashmere garments for him and her to refined scarves, from Sicily bags to shoes.</p>
+            <a href="#car-dealer"><button class="find-btn btn-primary" onclick="findDealer(1)">Get Info</button></a>
+            <p class="rest-name">DOLCE & GABBANA</p>
+        </div>
+        <hr>
+        <div class="prestige-section">
+            <img src="./img/clothing/prada.avif" alt="Prestigious clothing">
+            
+            <p class="middle-text">Discover Prada's iconic bags, in the emblematic classic designs and in the season's new materials and colorways.</p>
+            <a href="#car-dealer"><button class="find-btn btn-primary" onclick="findDealer(2)">Get Info</button></a>
+            <p class="rest-name">PRADA</p>
+        </div>
+        <hr>
+        <div class="prestige-section">
+            <img src="./img/clothing/Streetwear.jpg" alt="Prestigious clothing">
+            
+            <p class="middle-text">We serve kids, pros, dreamers, women, treams, coaches, men, beginners, girls, rebels, athleates. If you have a body, you are an athlete.</p>
+            <a href="#car-dealer"><button class="find-btn btn-primary" onclick="findDealer(3)">Get Info</button></a>
+            <p class="rest-name">JORDAN</p>
+        </div>
+        <hr>
+        <div class="prestige-section">
+            <img src="./img/clothing/girls_with_glasses.jpg" alt="Prestigious clothing">
+
+            <p class="middle-text">The Tom Ford made to measure garment is the ultimate sartorial experience.</p>
+            <a href="#car-dealer"><button class="find-btn btn-primary" onclick="findDealer(4)">Get Info</button></a>
+            <P class="rest-name">TOM FORD</P>
+        </div>
+        <hr>
+    </div>
+    <div id="car-dealer" class="the-dealer"></div> 
+    <footer>
+        <p>
+            All rights reserved. ti-george web services &copy; 2025
+        </p>
+    </footer>   
+    
+    <script src="scripts/bootstrap/bootstrap.min.js"></script>
+    <script src="scripts/bootstrap/bootstrap.bundle.min.js"></script>
+</body>
+</html>

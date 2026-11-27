@@ -1,0 +1,70 @@
+/************************************
+***** Cell phone *******************
+************************************/
+@media screen and (max-width: 605px) {
+    header{
+        margin-bottom: 15%;
+    }
+
+    main section:nth-child(1){
+        margin-top: 25%!important;
+    }
+
+    main section:nth-child(1) h1{
+        font-size: var(--big-text)!important;
+    }
+
+    .content ul{
+        list-style: none;
+    }
+
+    .content ul li:nth-child(odd){
+        font-weight: 900;
+    }
+
+    /***********************************
+    * changing the order of the elements
+    ************************************/
+    .content{
+        display: flex;
+        flex-direction: column;
+        flex-grow: 1;
+    }
+
+    .content > aside:first-child{
+        order: 2;
+        width: 90%;
+        margin: 225% auto;
+        margin-bottom: 0;
+    }
+
+    .content > aside:nth-child(2){
+        order: 1;
+    }
+
+    .content > aside:nth-child(3){
+        order: 4;
+        width: 100%;
+        margin: 0 auto;
+    }
+
+    .content > aside:nth-child(4){
+        order: 3;
+        width: 90%;
+        margin : 0 auto;
+        height: auto;
+    }
+
+    /*******************
+    * Changing the sizes
+    ********************/
+    .content > aside:nth-child(2) > div{
+        display: flex;
+        flex-direction: column;
+        flex-grow: 1;
+    }
+
+    .content > aside:nth-child(2) > div div{
+        width: 80vw;
+    }
+}

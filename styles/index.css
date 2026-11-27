@@ -1,0 +1,74 @@
+/************************
+** Main Section Top *****
+*************************/
+main{
+    color: var(--grey-dark);
+}
+
+main section:nth-child(1){
+    text-transform: uppercase;
+    color: var(--tijo-red);
+    text-align: center;
+    margin-top: 7%;
+}
+
+main section:nth-child(1) h1{
+    font-size: var(--big-title);
+    font-weight: 900;
+}
+
+/***************************
+*** Main Section Middle ***
+***************************/
+section p.text-description{
+    width: var(--width-menu);
+    margin: 0 auto;
+}
+
+/***************************
+*** Main Section Bottom ***
+***************************/
+main > div{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    padding: 0 10%;
+    margin-top: 5%;
+} 
+
+main > div aside{
+    width: var(--width-aside);
+    height: 15em;
+}
+
+main > div aside:nth-child(2) > div{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+
+main > div aside:nth-child(2) > div > div{
+    width: 45%;
+    border: var(--black) 1px solid;
+    margin-bottom: 2%;
+}
+
+main > div aside img{
+    width: 100%;
+    height: 100%;
+}
+
+.name-title{
+    color: var(--tijo-red);
+    font-size: 2em;
+    font-size: 700;
+    margin-top: 5%;
+}
+
+.name-title p:first-child{
+    font-weight: 700;
+}
+
+.name-title a:hover{
+    color: var(--tijo-red);
+}

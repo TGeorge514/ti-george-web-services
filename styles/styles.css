@@ -1,0 +1,31 @@
+*{
+    margin: 0;  
+    padding: 0;
+    font-size: 24px;
+}
+
+:root{
+    /* Font Sizes */
+    --big-text: 2em;
+    --big-title: 5em;
+    
+    /* Colors */
+    --black: #000;
+    --white: #fff;
+    --greyish: #a9a0a0;
+    --grey-dark: #606360;
+    --tijo-red: #ed1c24;
+
+    /* Sizes (height, width, margin, padding) */
+    --width-menu: 70%;
+    --width-aside: 37%; 
+}
+
+.pacifico-regular {
+    font-family: "Pacifico", cursive;
+    font-weight: 400;
+}
+
+.tijo-red{
+    color: var(--tijo-red);
+}
