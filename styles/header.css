@@ -1,0 +1,33 @@
+header{
+    background-color: var(--navy);
+    height: 7em;
+    color: var(--white);
+    padding: .25% 0;
+    display: flex;
+    justify-content: space-between;
+    border-bottom: 5px solid var(--red);
+}
+
+header span{
+    height: 100%;
+}
+
+header span img{
+    height: 100%;
+}
+
+span.logo-navbar{
+    margin-left: 2%;
+}
+
+header > nav{
+    margin: auto 2%;
+    display: flex;
+    gap: 2em;
+    font-size: var(--mdlg-text);
+}
+
+header > nav a:hover{
+    border-bottom: 1px solid var(--white);
+    font-size: 1.05em;      /*INSTEAD ADD SHADOW*/
+}
